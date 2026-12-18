@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>À propos | Thomas NGUYEN DON</title>
+    <meta
+      name="description"
+      content="Thomas NGUYEN DON est un développeur web et logiciel en 2e année de licence informatique à Sorbonne Université."
+    />
+
+    <!-- thème du système -->
+    <script>
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem("theme");
+        } catch (e) {}
+        if (!theme)
+          theme = matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+        document.documentElement.setAttribute("data-bs-theme", theme);
+      })();
+    </script>
+
+    <!-- ressources -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="styles/style.css" rel="stylesheet" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- navbar   -->
+    <nav class="navbar navbar-expand-md bg-body sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="index.html">TN</a>
+        <button
+          id="themeToggle"
+          class="btn border-0 fs-5 ms-auto ms-md-3 me-2 me-md-0 order-md-last"
+          type="button"
+          aria-label="Changer de thème"
+        >
+          <i class="bi bi-moon-stars"></i>
+        </button>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Ouvrir le menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-md-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="a_propos.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projets.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="competences.html">Compétences</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="flex-grow-1 py-5">
+      <div class="container">
+        <h1 class="display-5 fw-bold text-center mb-5">À propos de moi</h1>
+
+        <div class="row align-items-center g-5 mb-5">
+          <div class="col-md-5 text-center">
+            <img
+              src="ressources/images/portrait.jpg"
+              alt="Thomas NGUYEN DON"
+              class="img-fluid rounded-4 shadow"
+            />
+          </div>
+          <div class="col-md-7">
+            <h2 class="h3 fw-bold mb-3">Mon Parcours</h2>
+            <p class="text-body-secondary">
+              Je suis un développeur web et logiciel passionné, actuellement en
+              deuxième année de licence informatique à Sorbonne Université. Mon
+              parcours académique m'a permis d'acquérir des compétences solides
+              en programmation, en conception d'interfaces utilisateur et en
+              développement de logiciels. Je suis particulièrement intéressé par
+              la création d'applications web interactives et intuitives qui
+              offrent une expérience utilisateur exceptionnelle.
+            </p>
+            <p class="text-body-secondary">
+              En dehors de mes études, je m'investis dans les arts visuels
+              (photographie, dessin numérique) et musicaux (chant, guitare). Ces
+              passions nourrissent ma créativité et influencent ma manière
+              d'aborder le développement logiciel, en mettant l'accent sur
+              l'esthétique et l'expérience utilisateur.
+            </p>
+          </div>
+        </div>
+
+        <section class="mb-5">
+          <h2 class="h3 fw-bold mb-3">Expérience &amp; Éducation</h2>
+
+          <div class="row g-3 my-4">
+            <div class="col-sm-4">
+              <div class="ratio ratio-4x3">
+                <img
+                  src="ressources/images/logoSU.svg"
+                  alt="Logo Sorbonne Université"
+                  class="rounded-3 object-fit-contain p-3"
+                />
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="ratio ratio-4x3">
+                <img
+                  src="ressources/images/jussieu.jpeg"
+                  alt="Jussieu"
+                  class="rounded-3 object-fit-cover"
+                />
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="ratio ratio-4x3">
+                <img
+                  src="ressources/images/lycPasteur.jpeg"
+                  alt="Lycée Pasteur"
+                  class="rounded-3 object-fit-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="border-start border-3 border-primary ps-4 ms-2">
+            <div class="timeline-item position-relative mb-4">
+              <span class="badge text-bg-primary mb-1">En cours</span>
+              <h3 class="h5 fw-semibold mb-0">
+                Licence 2 Informatique, parcours Développeur d'Applications et
+                Nouvelles Technologies (DANT)
+              </h3>
+              <p class="text-body-secondary mb-0">Sorbonne Université, Paris</p>
+            </div>
+            <div class="timeline-item position-relative mb-4">
+              <span class="badge text-bg-primary mb-1">2025-2026</span>
+              <h3 class="h5 fw-semibold mb-0">
+                Licence 1 Portail Mathématiques-Informatique
+              </h3>
+              <p class="text-body-secondary mb-0">Sorbonne Université, Paris</p>
+            </div>
+            <div class="timeline-item position-relative">
+              <span class="badge text-bg-primary mb-1">2023-2024</span>
+              <h3 class="h5 fw-semibold mb-0">Baccalauréat général</h3>
+              <p class="text-body-secondary mb-0">Lycée Pasteur, Besançon</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="p-4 p-md-5 bg-body-tertiary rounded-4">
+          <h2 class="h3 fw-bold mb-3">Tutorat lycéen</h2>
+          <p class="text-body-secondary mb-0">
+            Depuis peu, je m'engage à tutorer des lycéens en Mathématiques.
+            J'organise des sessions de tutorat hebdomadaires où je propose des
+            explications claires, des exercices pratiques et des conseils pour
+            améliorer leur compréhension et leurs compétences.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="border-top py-4">
+      <div
+        class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3"
+      >
+        <p class="mb-0 text-body-secondary small">
+          © <span id="year"></span> Thomas NGUYEN DON. Tous droits réservés.
+          <span class="mx-1"></span>
+          <a href="mentions-legales.html" class="link-secondary"
+            >Mentions légales</a
+          >
+        </p>
+        <div class="d-flex gap-3 fs-5">
+          <a
+            href="https://github.com/thomasngdn"
+            class="link-secondary"
+            aria-label="GitHub"
+            target="_blank"
+            rel="noopener"
+            ><i class="bi bi-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/thomasngdn/"
+            class="link-secondary"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="bi bi-linkedin"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>

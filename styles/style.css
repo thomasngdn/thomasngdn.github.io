@@ -1,0 +1,80 @@
+:root {
+  --bs-primary: #4f46e5;
+  --bs-primary-rgb: 79, 70, 229;
+  --bs-body-font-family: "Poppins", system-ui, sans-serif;
+}
+
+/* boutons */
+.btn-primary, .btn-outline-primary {
+  --btn-on-primary: #fff;
+  --bs-btn-hover-color: var(--btn-on-primary);
+  --bs-btn-active-color: var(--btn-on-primary);
+}
+.btn-primary {
+  --bs-btn-color: var(--btn-on-primary);
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: color-mix(in srgb, var(--bs-primary) 85%, #000);
+  --bs-btn-hover-border-color: color-mix(in srgb, var(--bs-primary) 80%, #000);
+  --bs-btn-active-bg: color-mix(in srgb, var(--bs-primary) 80%, #000);
+  --bs-btn-active-border-color: color-mix(in srgb, var(--bs-primary) 75%, #000);
+  --bs-btn-disabled-bg: var(--bs-primary);
+  --bs-btn-disabled-border-color: var(--bs-primary);
+  --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: var(--bs-primary);
+  --bs-btn-hover-border-color: var(--bs-primary);
+  --bs-btn-active-bg: var(--bs-primary);
+  --bs-btn-active-border-color: var(--bs-primary);
+  --bs-btn-disabled-color: var(--bs-primary);
+  --bs-btn-disabled-border-color: var(--bs-primary);
+  --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+}
+
+/* page active en surbrillance (Navbar) */
+.navbar { --bs-navbar-active-color: var(--bs-primary); }
+
+/* ombre de la navbar */
+.navbar.scrolled { box-shadow: 0 .25rem 1rem rgba(0,0,0,.08); }
+
+/* photo de profil */
+.portrait {
+  max-width: 380px;
+  aspect-ratio: 1;
+}
+
+/* effet au survol des cartes (Projets) */
+.project-card { transition: transform .25s, box-shadow .25s; }
+.project-card:hover { transform: translateY(-6px); box-shadow: 0 1rem 2rem rgba(0,0,0,.12) !important; }
+
+/* frise chronologique */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 9px);
+  top: .35rem;
+  width: 15px; height: 15px;
+  border-radius: 50%;
+  background: var(--bs-primary);
+}
+
+/* mode sombre*/
+[data-bs-theme="dark"] {
+  --bs-primary: #818cf8;
+  --bs-primary-rgb: 129, 140, 248;
+}
+[data-bs-theme="dark"] .btn {
+  --btn-on-primary: var(--bs-body-bg); /* texte lisible sur l'indigo clair */
+}
+[data-bs-theme="dark"] .navbar.scrolled { box-shadow: 0 .25rem 1rem rgba(0,0,0,.5); }
+[data-bs-theme="dark"] .project-card:hover { box-shadow: 0 1rem 2rem rgba(0,0,0,.5) !important; }
+
+/* les liens reprennent leur couleur d'origine après un clic */
+a:focus:not(:focus-visible) { outline: none; box-shadow: none; }
+a.link-secondary:focus:not(:focus-visible) {
+  color: RGBA(var(--bs-secondary-rgb), var(--bs-link-opacity, 1)) !important;
+}
+a.link-secondary:hover { color: RGBA(var(--bs-secondary-rgb), .75) !important; }
